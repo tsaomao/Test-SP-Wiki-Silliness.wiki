@@ -8,10 +8,9 @@
 ## You are here! (around mid-November)
 ## Plans
 ### [Solarpunks Organization Core](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core):
-* **Vision / Mission Statement**<br />_The mission statement and roadmaps should be written so that new members understand the overall vision, mission, attitude,  and atmosphere that we are looking to achieve and maintain within the community. Both new and old members should know exactly what to expect from Solarpunks and know what is also expected of them while also having a general idea of where we are going._
-* **Member Verification, Onboarding, and Orientation**<br />_Both onboarding and verification aim to maintain the integrity of the Solarpunk discord (and its subsidiary projects) by preventing bad actors from having easy and immediate access to them. We will likely grandfather in already joined members._
-* **Finance Handling, Donations, and Project Funding**<br />_Financial services, including setting money controllers, paying taxes, banking, collecting and holding donations, and spending from the balance to support infrastructure and project funding._
-* **Non-Profit/Co-Op/Guild/DAO transition research**<br />_Corporate and non-corporate governance and organizational structures, to authentically represent our community to the outside world, and to handle both governance and legal entityship, as well as to defray or control liability. In some of these structures, a board with some skilled participants may be required. We will probably also need hours from a lawyer, pro bono or paid._
+* **Vision / Mission Statement**
+* **Member Verification, Onboarding, and Orientation**
+* **Non-Profit/Co-Op/Guild/DAO transition research**
 ### Branding / Outreach:
 * **Social Media Presence**<br />_Trinity will recruit some more social media leaders to share community growth and management with her. This team would be responsible for future recruiting, marketing, and social media: a website, and presence on the platforms we want to use to spread the word._
 * **Branded Style Guide**<br />_Develop a unified visual and written style guide for our publications._
