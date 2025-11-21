@@ -1,1 +1,1 @@
-[Roadmap](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Roadmap-Wiki) - Solarpunks Organization Core - Vision / Mission Statement
+[Roadmap](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Roadmap-Wiki) - [Solarpunks Organization Core](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core) - Vision / Mission Statement
