@@ -7,7 +7,7 @@
 * Second project started - EARXTC (14-11-2025)
 ## You are here! (around mid-November)
 ## Plans
-### [Solarpunks Organization Core](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core):
+### [Solarpunks Organization Core|Solarpunks-Organization-Core]]:
 * **[Vision / Mission Statement](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core-%E2%80%90-Vision---Mission-Statement)**
 * **[Member Verification, Onboarding, and Orientation](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core-%E2%80%90-Member-Verification,-Onboarding,-and-Orientation)**
 * **Finance Handling, Donations, and Project Funding**
