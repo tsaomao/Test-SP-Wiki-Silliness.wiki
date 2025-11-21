@@ -8,7 +8,7 @@
 ## You are here! (around mid-November)
 ## Plans
 ### [[Solarpunks Organization Core|Solarpunks-Organization-Core]]:
-* **[[Vision / Mission Statement|Solarpunks-Organization-Core-%E2%80%90-Vision---Mission-Statement]]**
+* **[[Vision / Mission Statement|Solarpunks-Organization-Core-/-Vision---Mission-Statement]]**
 * **[Member Verification, Onboarding, and Orientation](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core-%E2%80%90-Member-Verification,-Onboarding,-and-Orientation)**
 * **Finance Handling, Donations, and Project Funding**
 * **Non-Profit/Co-Op/Guild/DAO transition research**
