@@ -10,6 +10,7 @@
 ### [Solarpunks Organization Core](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core):
 * **Vision / Mission Statement**
 * **Member Verification, Onboarding, and Orientation**
+* **Finance Handling, Donations, and Project Funding**
 * **Non-Profit/Co-Op/Guild/DAO transition research**
 ### Branding / Outreach:
 * **Social Media Presence**<br />_Trinity will recruit some more social media leaders to share community growth and management with her. This team would be responsible for future recruiting, marketing, and social media: a website, and presence on the platforms we want to use to spread the word._
