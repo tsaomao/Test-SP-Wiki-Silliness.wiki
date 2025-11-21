@@ -8,8 +8,8 @@
 ## You are here! (around mid-November)
 ## Plans
 ### [[Solarpunks Organization Core|Solarpunks-Organization-Core]]:
-* **[[Vision / Mission Statement|Solarpunks-Organization-Core-‐-Vision---Mission-Statement]]**
-* **[[Member Verification, Onboarding, and Orientation|Solarpunks-Organization-Core-‐-Member-Verification,-Onboarding,-and-Orientation]]**
+* **[[Vision / Mission Statement|Vision---Mission-Statement]]**
+* **[[Member Verification, Onboarding, and Orientation|Member-Verification,-Onboarding,-and-Orientation]]**
 * **Finance Handling, Donations, and Project Funding**
 * **Non-Profit/Co-Op/Guild/DAO transition research**
 ### Branding / Outreach:
