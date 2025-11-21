@@ -7,7 +7,7 @@
 * Second project started - EARXTC (14-11-2025)
 ## You are here! (around mid-November)
 ## Plans
-### Solarpunks Organization Core:
+### [Solarpunks Organization Core](https://github.com/tsaomao/Test-SP-Wiki-Silliness/wiki/Solarpunks-Organization-Core):
 * **Vision / Mission Statement**<br />_The mission statement and roadmaps should be written so that new members understand the overall vision, mission, attitude,  and atmosphere that we are looking to achieve and maintain within the community. Both new and old members should know exactly what to expect from Solarpunks and know what is also expected of them while also having a general idea of where we are going._
 * **Member Verification, Onboarding, and Orientation**<br />_Both onboarding and verification aim to maintain the integrity of the Solarpunk discord (and its subsidiary projects) by preventing bad actors from having easy and immediate access to them. We will likely grandfather in already joined members._
 * **Finance Handling, Donations, and Project Funding**<br />_Financial services, including setting money controllers, paying taxes, banking, collecting and holding donations, and spending from the balance to support infrastructure and project funding._
